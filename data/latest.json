@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-28T05:01:05.029Z",
+  "asOf": "2026-11-28T14:20:16.106Z",
   "gold": [
     {
       "kind": "gold",
@@ -37,8 +37,8 @@
       ],
       "asOf": "2026-11-27T19:44:58.000Z",
       "extra": {
-        "usdCny": 6.65512276,
-        "cnyPerGramApprox": 784.94
+        "usdCny": 6.65671838,
+        "cnyPerGramApprox": 785.13
       }
     },
     {
@@ -50,7 +50,7 @@
       "vendor": "gold-api.com",
       "source": "gold-api.com:XAU",
       "url": "https://gold-api.com",
-      "asOf": "2026-11-28T05:00:51Z",
+      "asOf": "2026-11-28T14:19:56Z",
       "spark": [
         4051.60009765625,
         4031.39990234375,
@@ -76,25 +76,25 @@
         3639.60009765625
       ],
       "extra": {
-        "usdCny": 6.65512276,
-        "cnyPerGramApprox": 780.98
+        "usdCny": 6.65671838,
+        "cnyPerGramApprox": 781.17
       }
     },
     {
       "kind": "gold",
       "title": "Gold spot (derived from USD/XAU)",
-      "price": 3655.08,
+      "price": 3654.49,
       "currency": "USD",
       "unit": "oz",
       "vendor": "fawazahmed0/exchange-api",
       "source": "currency-api:usd.xau",
       "url": "https://github.com/fawazahmed0/exchange-api",
       "extra": {
-        "usdCny": 6.65512276,
-        "cnyPerGramApprox": 782.07
+        "usdCny": 6.65671838,
+        "cnyPerGramApprox": 782.13
       },
       "note": "Daily FX table, not tick-level COMEX.",
-      "asOf": "2026-11-27T00:00:00.000Z",
+      "asOf": "2026-11-28T00:00:00.000Z",
       "spark": [
         4051.60009765625,
         4031.39990234375,
@@ -123,10 +123,10 @@
     {
       "kind": "gold",
       "title": "PAXG (tokenized gold)",
-      "price": 3650.63,
+      "price": 3643.28,
       "currency": "USD",
       "unit": "oz",
-      "changePct": 0.810250289788954,
+      "changePct": 0.46074154464209405,
       "vendor": "CoinGecko",
       "source": "coingecko:pax-gold",
       "url": "https://www.coingecko.com/en/coins/pax-gold",
@@ -161,13 +161,13 @@
         3571.622389543104,
         3558.05091370749,
         3651.217942309441,
-        3650.610128332742
+        3643.111795872222
       ],
       "note": "On-chain gold proxy, not COMEX.",
-      "asOf": "2026-11-28T05:01:00.490Z",
+      "asOf": "2026-11-28T14:20:15.659Z",
       "extra": {
-        "usdCny": 6.65512276,
-        "cnyPerGramApprox": 781.11
+        "usdCny": 6.65671838,
+        "cnyPerGramApprox": 779.73
       }
     }
   ],
@@ -354,7 +354,7 @@
         "vram": 32,
         "watchModel": "RTX5090"
       },
-      "asOf": "2026-11-28T05:01:00.918Z"
+      "asOf": "2026-11-28T14:20:15.797Z"
     },
     {
       "kind": "gpu",
@@ -370,7 +370,7 @@
         "vram": 16,
         "watchModel": "RTX5080"
       },
-      "asOf": "2026-11-28T05:01:00.918Z"
+      "asOf": "2026-11-28T14:20:15.797Z"
     },
     {
       "kind": "gpu",
@@ -386,12 +386,44 @@
         "vram": 24,
         "watchModel": "RTX4090"
       },
-      "asOf": "2026-11-28T05:01:00.918Z"
+      "asOf": "2026-11-28T14:20:15.797Z"
     },
     {
       "kind": "gpu",
-      "title": "H100 SXM cloud rental · RunPod",
-      "price": 2.69,
+      "title": "H100 NVL cloud rental · RunPod",
+      "price": 2.59,
+      "currency": "USD",
+      "unit": "GPU-hour",
+      "inStock": true,
+      "vendor": "RunPod",
+      "source": "runpod:graphql",
+      "url": "https://www.runpod.io/gpu-instance/pricing",
+      "extra": {
+        "vram": 94,
+        "watchModel": "H100"
+      },
+      "asOf": "2026-11-28T14:20:15.797Z"
+    },
+    {
+      "kind": "gpu",
+      "title": "B200 cloud rental · RunPod",
+      "price": 5.98,
+      "currency": "USD",
+      "unit": "GPU-hour",
+      "inStock": true,
+      "vendor": "RunPod",
+      "source": "runpod:graphql",
+      "url": "https://www.runpod.io/gpu-instance/pricing",
+      "extra": {
+        "vram": 180,
+        "watchModel": "B200"
+      },
+      "asOf": "2026-11-28T14:20:15.797Z"
+    },
+    {
+      "kind": "gpu",
+      "title": "A100 PCIe cloud rental · RunPod",
+      "price": 1.19,
       "currency": "USD",
       "unit": "GPU-hour",
       "inStock": true,
@@ -400,41 +432,9 @@
       "url": "https://www.runpod.io/gpu-instance/pricing",
       "extra": {
         "vram": 80,
-        "watchModel": "H100"
-      },
-      "asOf": "2026-11-28T05:01:00.918Z"
-    },
-    {
-      "kind": "gpu",
-      "title": "A100 SXM 40GB cloud rental · RunPod",
-      "price": 1,
-      "currency": "USD",
-      "unit": "GPU-hour",
-      "inStock": true,
-      "vendor": "RunPod",
-      "source": "runpod:graphql",
-      "url": "https://www.runpod.io/gpu-instance/pricing",
-      "extra": {
-        "vram": 40,
         "watchModel": "A100"
       },
-      "asOf": "2026-11-28T05:01:00.918Z"
-    },
-    {
-      "kind": "gpu",
-      "title": "RTX 6000 Ada cloud rental · RunPod",
-      "price": 0.74,
-      "currency": "USD",
-      "unit": "GPU-hour",
-      "inStock": true,
-      "vendor": "RunPod",
-      "source": "runpod:graphql",
-      "url": "https://www.runpod.io/gpu-instance/pricing",
-      "extra": {
-        "vram": 48,
-        "watchModel": "RTX6000"
-      },
-      "asOf": "2026-11-28T05:01:00.918Z"
+      "asOf": "2026-11-28T14:20:15.797Z"
     },
     {
       "kind": "gpu",
@@ -475,8 +475,8 @@
     },
     {
       "kind": "gpu",
-      "title": "B200 cloud rental · RunPod",
-      "price": 5.98,
+      "title": "RTX 6000 Ada cloud rental · RunPod",
+      "price": 0.74,
       "currency": "USD",
       "unit": "GPU-hour",
       "inStock": true,
@@ -484,29 +484,14 @@
       "source": "runpod:graphql",
       "url": "https://www.runpod.io/gpu-instance/pricing",
       "extra": {
-        "vram": 180,
-        "watchModel": "B200",
+        "vram": 48,
+        "watchModel": "RTX6000",
         "fromSnapshot": true
       },
       "asOf": "2026-09-13T10:55:05.227Z"
     }
   ],
   "macmini": [
-    {
-      "kind": "macmini",
-      "title": "Refurbished Mac mini Apple M4 Chip with 10-Core CPU and 10-Core GPU, 10Gb Ethernet ",
-      "price": "759.00",
-      "currency": "USD",
-      "unit": "unit",
-      "inStock": true,
-      "vendor": "Apple Certified Refurbished",
-      "source": "apple:bootstrap",
-      "url": "https://www.apple.com/shop/refurbished/mac/mac-mini",
-      "extra": {
-        "sku": "G1CF4LL/A"
-      },
-      "asOf": "2026-11-28T05:01:00.967Z"
-    },
     {
       "kind": "macmini",
       "title": "Refurbished Mac mini Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet ",
@@ -520,7 +505,7 @@
       "extra": {
         "sku": "FU9E3LL/A"
       },
-      "asOf": "2026-11-28T05:01:00.967Z"
+      "asOf": "2026-11-28T14:20:15.535Z"
     },
     {
       "kind": "macmini",
@@ -535,7 +520,7 @@
       "extra": {
         "sku": "G1CF7LL/A"
       },
-      "asOf": "2026-11-28T05:01:00.967Z"
+      "asOf": "2026-11-28T14:20:15.535Z"
     },
     {
       "kind": "macmini",
@@ -550,7 +535,7 @@
       "extra": {
         "sku": "FCX44LL/A"
       },
-      "asOf": "2026-11-28T05:01:00.967Z"
+      "asOf": "2026-11-28T14:20:15.535Z"
     },
     {
       "kind": "macmini",
@@ -565,7 +550,7 @@
       "extra": {
         "sku": "G1KZALL/A"
       },
-      "asOf": "2026-11-28T05:01:00.967Z"
+      "asOf": "2026-11-28T14:20:15.535Z"
     },
     {
       "kind": "macmini",
@@ -580,7 +565,7 @@
       "extra": {
         "sku": "G1KZCLL/A"
       },
-      "asOf": "2026-11-28T05:01:00.967Z"
+      "asOf": "2026-11-28T14:20:15.535Z"
     },
     {
       "kind": "macmini",
@@ -595,7 +580,7 @@
       "extra": {
         "sku": "G1JV1LL/A"
       },
-      "asOf": "2026-11-28T05:01:00.967Z"
+      "asOf": "2026-11-28T14:20:15.535Z"
     },
     {
       "kind": "macmini",
@@ -610,7 +595,7 @@
       "extra": {
         "sku": "G1JV2LL/A"
       },
-      "asOf": "2026-11-28T05:01:00.967Z"
+      "asOf": "2026-11-28T14:20:15.535Z"
     },
     {
       "kind": "macmini",
@@ -625,7 +610,7 @@
       "extra": {
         "sku": "G1JV7LL/A"
       },
-      "asOf": "2026-11-28T05:01:00.967Z"
+      "asOf": "2026-11-28T14:20:15.535Z"
     },
     {
       "kind": "macmini",
@@ -640,7 +625,7 @@
       "extra": {
         "sku": "G1JV8LL/A"
       },
-      "asOf": "2026-11-28T05:01:00.967Z"
+      "asOf": "2026-11-28T14:20:15.535Z"
     },
     {
       "kind": "macmini",
@@ -655,7 +640,7 @@
       "extra": {
         "sku": "G1JVJLL/A"
       },
-      "asOf": "2026-11-28T05:01:00.967Z"
+      "asOf": "2026-11-28T14:20:15.535Z"
     },
     {
       "kind": "macmini",
@@ -670,7 +655,7 @@
       "extra": {
         "sku": "G1KZGLL/A"
       },
-      "asOf": "2026-11-28T05:01:00.967Z"
+      "asOf": "2026-11-28T14:20:15.535Z"
     },
     {
       "kind": "macmini",
@@ -682,7 +667,7 @@
       "source": "static:msrp",
       "url": "https://www.apple.com/shop/buy-mac/mac-mini",
       "note": "US list as of Apple's 2024 M4 refresh; confirm on buy page.",
-      "asOf": "2026-11-28T05:01:00.967Z"
+      "asOf": "2026-11-28T14:20:15.600Z"
     },
     {
       "kind": "macmini",
@@ -694,7 +679,7 @@
       "source": "static:msrp",
       "url": "https://www.apple.com/shop/buy-mac/mac-mini",
       "note": "Typical US starting config; confirm on buy page.",
-      "asOf": "2026-11-28T05:01:00.967Z"
+      "asOf": "2026-11-28T14:20:15.600Z"
     },
     {
       "kind": "macmini",
