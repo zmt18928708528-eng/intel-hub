@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-28T21:54:46.279Z",
+  "asOf": "2026-11-29T03:05:50.922Z",
   "gold": [
     {
       "kind": "gold",
@@ -50,7 +50,7 @@
       "vendor": "gold-api.com",
       "source": "gold-api.com:XAU",
       "url": "https://gold-api.com",
-      "asOf": "2026-11-28T21:54:26Z",
+      "asOf": "2026-11-29T03:05:27Z",
       "spark": [
         4051.60009765625,
         4031.39990234375,
@@ -123,15 +123,14 @@
     {
       "kind": "gold",
       "title": "PAXG (tokenized gold)",
-      "price": 3643.68,
+      "price": 3651.04,
       "currency": "USD",
       "unit": "oz",
-      "changePct": 0.022980991500860158,
+      "changePct": -0.03669150531074153,
       "vendor": "CoinGecko",
       "source": "coingecko:pax-gold",
       "url": "https://www.coingecko.com/en/coins/pax-gold",
       "spark": [
-        4006.5406509089803,
         3897.720570008539,
         3897.053842918084,
         3908.349315523544,
@@ -161,13 +160,14 @@
         3571.622389543104,
         3558.05091370749,
         3651.217942309441,
-        3643.6367581397176
+        3649.620892923939,
+        3651.281845106157
       ],
       "note": "On-chain gold proxy, not COMEX.",
-      "asOf": "2026-11-28T21:54:43.804Z",
+      "asOf": "2026-11-29T03:05:48.943Z",
       "extra": {
         "usdCny": 6.65671838,
-        "cnyPerGramApprox": 779.81
+        "cnyPerGramApprox": 781.39
       }
     }
   ],
@@ -354,7 +354,7 @@
         "vram": 32,
         "watchModel": "RTX5090"
       },
-      "asOf": "2026-11-28T21:54:44.105Z"
+      "asOf": "2026-11-29T03:05:49.314Z"
     },
     {
       "kind": "gpu",
@@ -370,7 +370,7 @@
         "vram": 16,
         "watchModel": "RTX5080"
       },
-      "asOf": "2026-11-28T21:54:44.105Z"
+      "asOf": "2026-11-29T03:05:49.314Z"
     },
     {
       "kind": "gpu",
@@ -386,7 +386,7 @@
         "vram": 24,
         "watchModel": "RTX4090"
       },
-      "asOf": "2026-11-28T21:54:44.105Z"
+      "asOf": "2026-11-29T03:05:49.314Z"
     },
     {
       "kind": "gpu",
@@ -402,7 +402,7 @@
         "vram": 94,
         "watchModel": "H100"
       },
-      "asOf": "2026-11-28T21:54:44.105Z"
+      "asOf": "2026-11-29T03:05:49.314Z"
     },
     {
       "kind": "gpu",
@@ -418,7 +418,7 @@
         "vram": 180,
         "watchModel": "B200"
       },
-      "asOf": "2026-11-28T21:54:44.105Z"
+      "asOf": "2026-11-29T03:05:49.314Z"
     },
     {
       "kind": "gpu",
@@ -434,7 +434,7 @@
         "vram": 40,
         "watchModel": "A100"
       },
-      "asOf": "2026-11-28T21:54:44.105Z"
+      "asOf": "2026-11-29T03:05:49.314Z"
     },
     {
       "kind": "gpu",
@@ -450,7 +450,7 @@
         "vram": 48,
         "watchModel": "RTX6000"
       },
-      "asOf": "2026-11-28T21:54:44.105Z"
+      "asOf": "2026-11-29T03:05:49.314Z"
     },
     {
       "kind": "gpu",
@@ -504,22 +504,7 @@
       "extra": {
         "sku": "FU9E3LL/A"
       },
-      "asOf": "2026-11-28T21:54:43.886Z"
-    },
-    {
-      "kind": "macmini",
-      "title": "Refurbished Mac mini Apple M4 Chip with 10-Core CPU and 10-Core GPU, Gigabit Ethernet ",
-      "price": "1099.00",
-      "currency": "USD",
-      "unit": "unit",
-      "inStock": true,
-      "vendor": "Apple Certified Refurbished",
-      "source": "apple:bootstrap",
-      "url": "https://www.apple.com/shop/refurbished/mac/mac-mini",
-      "extra": {
-        "sku": "G1CF7LL/A"
-      },
-      "asOf": "2026-11-28T21:54:43.886Z"
+      "asOf": "2026-11-29T03:05:48.979Z"
     },
     {
       "kind": "macmini",
@@ -534,7 +519,7 @@
       "extra": {
         "sku": "FCX44LL/A"
       },
-      "asOf": "2026-11-28T21:54:43.886Z"
+      "asOf": "2026-11-29T03:05:48.979Z"
     },
     {
       "kind": "macmini",
@@ -549,7 +534,7 @@
       "extra": {
         "sku": "G1KZALL/A"
       },
-      "asOf": "2026-11-28T21:54:43.886Z"
+      "asOf": "2026-11-29T03:05:48.979Z"
     },
     {
       "kind": "macmini",
@@ -564,22 +549,7 @@
       "extra": {
         "sku": "G1KZCLL/A"
       },
-      "asOf": "2026-11-28T21:54:43.886Z"
-    },
-    {
-      "kind": "macmini",
-      "title": "Refurbished Mac mini Apple M4 Pro Chip with 12-Core CPU and 16-Core GPU, 10Gb Ethernet ",
-      "price": "2209.00",
-      "currency": "USD",
-      "unit": "unit",
-      "inStock": true,
-      "vendor": "Apple Certified Refurbished",
-      "source": "apple:bootstrap",
-      "url": "https://www.apple.com/shop/refurbished/mac/mac-mini",
-      "extra": {
-        "sku": "G1JV2LL/A"
-      },
-      "asOf": "2026-11-28T21:54:43.886Z"
+      "asOf": "2026-11-29T03:05:48.979Z"
     },
     {
       "kind": "macmini",
@@ -594,7 +564,7 @@
       "extra": {
         "sku": "G1JV7LL/A"
       },
-      "asOf": "2026-11-28T21:54:43.886Z"
+      "asOf": "2026-11-29T03:05:48.979Z"
     },
     {
       "kind": "macmini",
@@ -609,7 +579,7 @@
       "extra": {
         "sku": "G1JV8LL/A"
       },
-      "asOf": "2026-11-28T21:54:43.886Z"
+      "asOf": "2026-11-29T03:05:48.979Z"
     },
     {
       "kind": "macmini",
@@ -624,7 +594,7 @@
       "extra": {
         "sku": "G1JVJLL/A"
       },
-      "asOf": "2026-11-28T21:54:43.886Z"
+      "asOf": "2026-11-29T03:05:48.979Z"
     },
     {
       "kind": "macmini",
@@ -639,7 +609,7 @@
       "extra": {
         "sku": "G1KZGLL/A"
       },
-      "asOf": "2026-11-28T21:54:43.886Z"
+      "asOf": "2026-11-29T03:05:48.979Z"
     },
     {
       "kind": "macmini",
@@ -651,7 +621,7 @@
       "source": "static:msrp",
       "url": "https://www.apple.com/shop/buy-mac/mac-mini",
       "note": "US list as of Apple's 2024 M4 refresh; confirm on buy page.",
-      "asOf": "2026-11-28T21:54:43.918Z"
+      "asOf": "2026-11-29T03:05:48.979Z"
     },
     {
       "kind": "macmini",
@@ -663,7 +633,7 @@
       "source": "static:msrp",
       "url": "https://www.apple.com/shop/buy-mac/mac-mini",
       "note": "Typical US starting config; confirm on buy page.",
-      "asOf": "2026-11-28T21:54:43.918Z"
+      "asOf": "2026-11-29T03:05:48.979Z"
     },
     {
       "kind": "macmini",
