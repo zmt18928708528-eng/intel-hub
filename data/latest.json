@@ -1,18 +1,17 @@
 {
-  "asOf": "2026-12-10T23:07:36.638Z",
+  "asOf": "2026-12-11T12:08:14.533Z",
   "gold": [
     {
       "kind": "gold",
       "title": "COMEX Gold futures",
-      "price": 3705.4,
+      "price": 3760.1,
       "currency": "USD",
       "unit": "oz",
-      "changePct": -1.079,
+      "changePct": 0.382,
       "vendor": "Yahoo Finance",
       "source": "yahoo:GC=F",
       "url": "https://finance.yahoo.com/quote/GC%3DF",
       "spark": [
-        4030.199951171875,
         4000.5,
         3885.300048828125,
         3886.300048828125,
@@ -33,26 +32,26 @@
         3784.800048828125,
         3797.10009765625,
         3801.800048828125,
-        3705.39990234375
+        3745.800048828125,
+        3760.10009765625
       ],
-      "asOf": "2026-12-10T21:59:59.000Z",
+      "asOf": "2026-12-11T11:58:07.000Z",
       "extra": {
         "usdCny": 6.67405808,
-        "cnyPerGramApprox": 795.09
+        "cnyPerGramApprox": 806.83
       }
     },
     {
       "kind": "gold",
       "title": "Gold spot XAU/USD",
-      "price": 3688.330078,
+      "price": 3732.48999,
       "currency": "USD",
       "unit": "oz",
       "vendor": "gold-api.com",
       "source": "gold-api.com:XAU",
       "url": "https://gold-api.com",
-      "asOf": "2026-12-10T23:07:23Z",
+      "asOf": "2026-12-11T12:07:54Z",
       "spark": [
-        4030.199951171875,
         4000.5,
         3885.300048828125,
         3886.300048828125,
@@ -73,11 +72,12 @@
         3784.800048828125,
         3797.10009765625,
         3801.800048828125,
-        3705.39990234375
+        3745.800048828125,
+        3760.10009765625
       ],
       "extra": {
         "usdCny": 6.67405808,
-        "cnyPerGramApprox": 791.43
+        "cnyPerGramApprox": 800.9
       }
     },
     {
@@ -96,7 +96,6 @@
       "note": "Daily FX table, not tick-level COMEX.",
       "asOf": "2026-12-10T00:00:00.000Z",
       "spark": [
-        4030.199951171875,
         4000.5,
         3885.300048828125,
         3886.300048828125,
@@ -117,21 +116,21 @@
         3784.800048828125,
         3797.10009765625,
         3801.800048828125,
-        3705.39990234375
+        3745.800048828125,
+        3760.10009765625
       ]
     },
     {
       "kind": "gold",
       "title": "PAXG (tokenized gold)",
-      "price": 3672.47,
+      "price": 3708.77,
       "currency": "USD",
       "unit": "oz",
-      "changePct": -3.283976427063553,
+      "changePct": -1.297322606695,
       "vendor": "CoinGecko",
       "source": "coingecko:pax-gold",
       "url": "https://www.coingecko.com/en/coins/pax-gold",
       "spark": [
-        4029.4444229328865,
         3971.8266151043836,
         3878.0219761797266,
         3874.4434528523993,
@@ -161,13 +160,14 @@
         3756.05112162039,
         3731.3472372507526,
         3799.081363261778,
-        3671.523835133802
+        3649.912984667068,
+        3708.4977469583428
       ],
       "note": "On-chain gold proxy, not COMEX.",
-      "asOf": "2026-12-10T23:07:33.737Z",
+      "asOf": "2026-12-11T12:08:11.676Z",
       "extra": {
         "usdCny": 6.67405808,
-        "cnyPerGramApprox": 788.02
+        "cnyPerGramApprox": 795.81
       }
     }
   ],
@@ -354,7 +354,7 @@
         "vram": 32,
         "watchModel": "RTX5090"
       },
-      "asOf": "2026-12-10T23:07:33.978Z"
+      "asOf": "2026-12-11T12:08:12.087Z"
     },
     {
       "kind": "gpu",
@@ -370,12 +370,12 @@
         "vram": 24,
         "watchModel": "RTX4090"
       },
-      "asOf": "2026-12-10T23:07:33.978Z"
+      "asOf": "2026-12-11T12:08:12.087Z"
     },
     {
       "kind": "gpu",
-      "title": "H100 SXM cloud rental · RunPod",
-      "price": 2.69,
+      "title": "H100 NVL cloud rental · RunPod",
+      "price": 2.59,
       "currency": "USD",
       "unit": "GPU-hour",
       "inStock": true,
@@ -383,10 +383,10 @@
       "source": "runpod:graphql",
       "url": "https://www.runpod.io/gpu-instance/pricing",
       "extra": {
-        "vram": 80,
+        "vram": 94,
         "watchModel": "H100"
       },
-      "asOf": "2026-12-10T23:07:33.979Z"
+      "asOf": "2026-12-11T12:08:12.087Z"
     },
     {
       "kind": "gpu",
@@ -402,7 +402,7 @@
         "vram": 180,
         "watchModel": "B200"
       },
-      "asOf": "2026-12-10T23:07:33.979Z"
+      "asOf": "2026-12-11T12:08:12.087Z"
     },
     {
       "kind": "gpu",
@@ -418,7 +418,7 @@
         "vram": 80,
         "watchModel": "A100"
       },
-      "asOf": "2026-12-10T23:07:33.979Z"
+      "asOf": "2026-12-11T12:08:12.087Z"
     },
     {
       "kind": "gpu",
@@ -434,7 +434,7 @@
         "vram": 48,
         "watchModel": "RTX6000"
       },
-      "asOf": "2026-12-10T23:07:33.979Z"
+      "asOf": "2026-12-11T12:08:12.087Z"
     },
     {
       "kind": "gpu",
@@ -504,7 +504,7 @@
       "extra": {
         "sku": "G1KZGLL/A"
       },
-      "asOf": "2026-12-10T23:07:33.865Z"
+      "asOf": "2026-12-11T12:08:11.886Z"
     },
     {
       "kind": "macmini",
@@ -516,7 +516,7 @@
       "source": "static:msrp",
       "url": "https://www.apple.com/shop/buy-mac/mac-mini",
       "note": "US list as of Apple's 2024 M4 refresh; confirm on buy page.",
-      "asOf": "2026-12-10T23:07:33.865Z"
+      "asOf": "2026-12-11T12:08:11.922Z"
     },
     {
       "kind": "macmini",
@@ -528,7 +528,7 @@
       "source": "static:msrp",
       "url": "https://www.apple.com/shop/buy-mac/mac-mini",
       "note": "Typical US starting config; confirm on buy page.",
-      "asOf": "2026-12-10T23:07:33.865Z"
+      "asOf": "2026-12-11T12:08:11.922Z"
     },
     {
       "kind": "macmini",
