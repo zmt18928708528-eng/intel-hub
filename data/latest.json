@@ -1,18 +1,17 @@
 {
-  "asOf": "2026-12-18T01:01:42.291Z",
+  "asOf": "2026-12-18T06:46:08.354Z",
   "gold": [
     {
       "kind": "gold",
       "title": "COMEX Gold futures",
-      "price": 3710.7,
+      "price": 3691.1,
       "currency": "USD",
       "unit": "oz",
-      "changePct": -0.64,
+      "changePct": -1.165,
       "vendor": "Yahoo Finance",
       "source": "yahoo:GC=F",
       "url": "https://finance.yahoo.com/quote/GC%3DF",
       "spark": [
-        3864.199951171875,
         3741.89990234375,
         3685.5,
         3515.39990234375,
@@ -33,26 +32,26 @@
         3689.60009765625,
         3738.10009765625,
         3638.800048828125,
-        3710.699951171875
+        3734.60009765625,
+        3691.10009765625
       ],
-      "asOf": "2026-12-18T00:51:28.000Z",
+      "asOf": "2026-12-18T06:36:01.000Z",
       "extra": {
         "usdCny": 6.71612855,
-        "cnyPerGramApprox": 801.25
+        "cnyPerGramApprox": 797.01
       }
     },
     {
       "kind": "gold",
       "title": "Gold spot XAU/USD",
-      "price": 3701.52002,
+      "price": 3674.360107,
       "currency": "USD",
       "unit": "oz",
       "vendor": "gold-api.com",
       "source": "gold-api.com:XAU",
       "url": "https://gold-api.com",
-      "asOf": "2026-12-18T01:01:38Z",
+      "asOf": "2026-12-18T06:45:38Z",
       "spark": [
-        3864.199951171875,
         3741.89990234375,
         3685.5,
         3515.39990234375,
@@ -73,11 +72,12 @@
         3689.60009765625,
         3738.10009765625,
         3638.800048828125,
-        3710.699951171875
+        3734.60009765625,
+        3691.10009765625
       ],
       "extra": {
         "usdCny": 6.71612855,
-        "cnyPerGramApprox": 799.26
+        "cnyPerGramApprox": 793.4
       }
     },
     {
@@ -96,7 +96,6 @@
       "note": "Daily FX table, not tick-level COMEX.",
       "asOf": "2026-12-17T00:00:00.000Z",
       "spark": [
-        3864.199951171875,
         3741.89990234375,
         3685.5,
         3515.39990234375,
@@ -117,16 +116,17 @@
         3689.60009765625,
         3738.10009765625,
         3638.800048828125,
-        3710.699951171875
+        3734.60009765625,
+        3691.10009765625
       ]
     },
     {
       "kind": "gold",
       "title": "PAXG (tokenized gold)",
-      "price": 3676.25,
+      "price": 3652.87,
       "currency": "USD",
       "unit": "oz",
-      "changePct": 0.9738752821660106,
+      "changePct": -0.2380919341280608,
       "vendor": "CoinGecko",
       "source": "coingecko:pax-gold",
       "url": "https://www.coingecko.com/en/coins/pax-gold",
@@ -161,13 +161,13 @@
         3676.455528145311,
         3642.8251384185724,
         3669.870840820043,
-        3676.679155738229
+        3652.873803380313
       ],
       "note": "On-chain gold proxy, not COMEX.",
-      "asOf": "2026-12-18T01:01:39.425Z",
+      "asOf": "2026-12-18T06:46:02.474Z",
       "extra": {
         "usdCny": 6.71612855,
-        "cnyPerGramApprox": 793.81
+        "cnyPerGramApprox": 788.76
       }
     }
   ],
@@ -354,7 +354,7 @@
         "vram": 32,
         "watchModel": "RTX5090"
       },
-      "asOf": "2026-12-18T01:01:39.818Z"
+      "asOf": "2026-12-18T06:46:02.722Z"
     },
     {
       "kind": "gpu",
@@ -370,7 +370,7 @@
         "vram": 16,
         "watchModel": "RTX5080"
       },
-      "asOf": "2026-12-18T01:01:39.818Z"
+      "asOf": "2026-12-18T06:46:02.722Z"
     },
     {
       "kind": "gpu",
@@ -386,12 +386,12 @@
         "vram": 24,
         "watchModel": "RTX4090"
       },
-      "asOf": "2026-12-18T01:01:39.818Z"
+      "asOf": "2026-12-18T06:46:02.722Z"
     },
     {
       "kind": "gpu",
-      "title": "H100 NVL cloud rental · RunPod",
-      "price": 2.59,
+      "title": "H100 PCIe cloud rental · RunPod",
+      "price": 1.99,
       "currency": "USD",
       "unit": "GPU-hour",
       "inStock": true,
@@ -399,10 +399,10 @@
       "source": "runpod:graphql",
       "url": "https://www.runpod.io/gpu-instance/pricing",
       "extra": {
-        "vram": 94,
+        "vram": 80,
         "watchModel": "H100"
       },
-      "asOf": "2026-12-18T01:01:39.818Z"
+      "asOf": "2026-12-18T06:46:02.722Z"
     },
     {
       "kind": "gpu",
@@ -418,7 +418,7 @@
         "vram": 180,
         "watchModel": "B200"
       },
-      "asOf": "2026-12-18T01:01:39.818Z"
+      "asOf": "2026-12-18T06:46:02.722Z"
     },
     {
       "kind": "gpu",
@@ -434,7 +434,7 @@
         "vram": 80,
         "watchModel": "A100"
       },
-      "asOf": "2026-12-18T01:01:39.818Z"
+      "asOf": "2026-12-18T06:46:02.722Z"
     },
     {
       "kind": "gpu",
@@ -450,7 +450,7 @@
         "vram": 48,
         "watchModel": "RTX6000"
       },
-      "asOf": "2026-12-18T01:01:39.818Z"
+      "asOf": "2026-12-18T06:46:02.722Z"
     },
     {
       "kind": "gpu",
@@ -483,7 +483,8 @@
         127.52999877929688,
         123.62000274658203,
         119.22000122070312,
-        123.27999877929688
+        123.27999877929688,
+        137.77000427246094
       ],
       "asOf": "2026-12-17T21:00:00.000Z"
     }
@@ -499,7 +500,7 @@
       "source": "apple:refurb",
       "url": "https://www.apple.com/shop/refurbished/mac/mac-mini",
       "note": "Watch the official refurb URL, or fork saadiq/refurb-mini-spy.",
-      "asOf": "2026-12-18T01:01:40.020Z"
+      "asOf": "2026-12-18T06:46:02.554Z"
     },
     {
       "kind": "macmini",
@@ -511,7 +512,7 @@
       "source": "static:msrp",
       "url": "https://www.apple.com/shop/buy-mac/mac-mini",
       "note": "US list as of Apple's 2024 M4 refresh; confirm on buy page.",
-      "asOf": "2026-12-18T01:01:40.020Z"
+      "asOf": "2026-12-18T06:46:02.554Z"
     },
     {
       "kind": "macmini",
@@ -523,7 +524,7 @@
       "source": "static:msrp",
       "url": "https://www.apple.com/shop/buy-mac/mac-mini",
       "note": "Typical US starting config; confirm on buy page.",
-      "asOf": "2026-12-18T01:01:40.020Z"
+      "asOf": "2026-12-18T06:46:02.554Z"
     },
     {
       "kind": "macmini",
@@ -556,7 +557,8 @@
         338.6499938964844,
         332.6700134277344,
         327.67999267578125,
-        326.57000732421875
+        326.57000732421875,
+        328.7300109863281
       ],
       "asOf": "2026-12-17T21:00:01.000Z"
     }
