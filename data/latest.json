@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-18T22:29:20.817Z",
+  "asOf": "2026-12-19T01:44:43.008Z",
   "gold": [
     {
       "kind": "gold",
@@ -50,7 +50,7 @@
       "vendor": "gold-api.com",
       "source": "gold-api.com:XAU",
       "url": "https://gold-api.com",
-      "asOf": "2026-12-18T22:29:10Z",
+      "asOf": "2026-12-19T01:44:10Z",
       "spark": [
         3741.89990234375,
         3685.5,
@@ -123,15 +123,14 @@
     {
       "kind": "gold",
       "title": "PAXG (tokenized gold)",
-      "price": 3632.07,
+      "price": 3634.31,
       "currency": "USD",
       "unit": "oz",
-      "changePct": -1.2133767148748853,
+      "changePct": -1.4004511147596215,
       "vendor": "CoinGecko",
       "source": "coingecko:pax-gold",
       "url": "https://www.coingecko.com/en/coins/pax-gold",
       "spark": [
-        3732.0416510352497,
         3594.9916830597795,
         3532.8069656840607,
         3549.3093783253166,
@@ -161,13 +160,14 @@
         3676.455528145311,
         3642.8251384185724,
         3669.870840820043,
-        3632.111819772589
+        3631.2849582840818,
+        3634.445925887976
       ],
       "note": "On-chain gold proxy, not COMEX.",
-      "asOf": "2026-12-18T22:29:18.361Z",
+      "asOf": "2026-12-19T01:44:37.229Z",
       "extra": {
         "usdCny": 6.70595023,
-        "cnyPerGramApprox": 783.08
+        "cnyPerGramApprox": 783.56
       }
     }
   ],
@@ -354,7 +354,7 @@
         "vram": 32,
         "watchModel": "RTX5090"
       },
-      "asOf": "2026-12-18T22:29:18.875Z"
+      "asOf": "2026-12-19T01:44:37.448Z"
     },
     {
       "kind": "gpu",
@@ -370,7 +370,7 @@
         "vram": 16,
         "watchModel": "RTX5080"
       },
-      "asOf": "2026-12-18T22:29:18.875Z"
+      "asOf": "2026-12-19T01:44:37.448Z"
     },
     {
       "kind": "gpu",
@@ -386,12 +386,12 @@
         "vram": 24,
         "watchModel": "RTX4090"
       },
-      "asOf": "2026-12-18T22:29:18.876Z"
+      "asOf": "2026-12-19T01:44:37.448Z"
     },
     {
       "kind": "gpu",
-      "title": "H100 SXM cloud rental · RunPod",
-      "price": 2.69,
+      "title": "H100 NVL cloud rental · RunPod",
+      "price": 2.59,
       "currency": "USD",
       "unit": "GPU-hour",
       "inStock": true,
@@ -399,10 +399,10 @@
       "source": "runpod:graphql",
       "url": "https://www.runpod.io/gpu-instance/pricing",
       "extra": {
-        "vram": 80,
+        "vram": 94,
         "watchModel": "H100"
       },
-      "asOf": "2026-12-18T22:29:18.876Z"
+      "asOf": "2026-12-19T01:44:37.448Z"
     },
     {
       "kind": "gpu",
@@ -418,7 +418,7 @@
         "vram": 180,
         "watchModel": "B200"
       },
-      "asOf": "2026-12-18T22:29:18.876Z"
+      "asOf": "2026-12-19T01:44:37.448Z"
     },
     {
       "kind": "gpu",
@@ -434,7 +434,7 @@
         "vram": 80,
         "watchModel": "A100"
       },
-      "asOf": "2026-12-18T22:29:18.876Z"
+      "asOf": "2026-12-19T01:44:37.449Z"
     },
     {
       "kind": "gpu",
@@ -450,7 +450,7 @@
         "vram": 48,
         "watchModel": "RTX6000"
       },
-      "asOf": "2026-12-18T22:29:18.876Z"
+      "asOf": "2026-12-19T01:44:37.449Z"
     },
     {
       "kind": "gpu",
@@ -483,8 +483,7 @@
         123.62000274658203,
         119.22000122070312,
         123.27999877929688,
-        137.77000427246094,
-        141.22000122070312
+        137.77000427246094
       ],
       "asOf": "2026-12-18T21:00:01.000Z"
     }
@@ -492,15 +491,48 @@
   "macmini": [
     {
       "kind": "macmini",
-      "title": "Refurbished Mac mini inventory",
-      "price": null,
+      "title": "Refurbished Mac mini Apple M2 Chip with 8‑Core CPU and 10‑Core GPU, 10GB Ethernet",
+      "price": "549.00",
       "currency": "USD",
-      "inStock": false,
-      "vendor": "Apple",
-      "source": "apple:refurb",
+      "unit": "unit",
+      "inStock": true,
+      "vendor": "Apple Certified Refurbished",
+      "source": "apple:bootstrap",
       "url": "https://www.apple.com/shop/refurbished/mac/mac-mini",
-      "note": "Watch the official refurb URL, or fork saadiq/refurb-mini-spy.",
-      "asOf": "2026-12-18T22:29:18.818Z"
+      "extra": {
+        "sku": "G16K0LL/A"
+      },
+      "asOf": "2026-12-19T01:44:37.256Z"
+    },
+    {
+      "kind": "macmini",
+      "title": "Refurbished Mac mini Apple M2 Chip with 8‑Core CPU and 10‑Core GPU",
+      "price": "809.00",
+      "currency": "USD",
+      "unit": "unit",
+      "inStock": true,
+      "vendor": "Apple Certified Refurbished",
+      "source": "apple:bootstrap",
+      "url": "https://www.apple.com/shop/refurbished/mac/mac-mini",
+      "extra": {
+        "sku": "G16L5LL/A"
+      },
+      "asOf": "2026-12-19T01:44:37.256Z"
+    },
+    {
+      "kind": "macmini",
+      "title": "Refurbished Mac mini Apple M2 Chip with 8‑Core CPU and 10‑Core GPU",
+      "price": "1229.00",
+      "currency": "USD",
+      "unit": "unit",
+      "inStock": true,
+      "vendor": "Apple Certified Refurbished",
+      "source": "apple:bootstrap",
+      "url": "https://www.apple.com/shop/refurbished/mac/mac-mini",
+      "extra": {
+        "sku": "G16LDLL/A"
+      },
+      "asOf": "2026-12-19T01:44:37.256Z"
     },
     {
       "kind": "macmini",
@@ -512,7 +544,7 @@
       "source": "static:msrp",
       "url": "https://www.apple.com/shop/buy-mac/mac-mini",
       "note": "US list as of Apple's 2024 M4 refresh; confirm on buy page.",
-      "asOf": "2026-12-18T22:29:18.818Z"
+      "asOf": "2026-12-19T01:44:37.256Z"
     },
     {
       "kind": "macmini",
@@ -524,7 +556,7 @@
       "source": "static:msrp",
       "url": "https://www.apple.com/shop/buy-mac/mac-mini",
       "note": "Typical US starting config; confirm on buy page.",
-      "asOf": "2026-12-18T22:29:18.818Z"
+      "asOf": "2026-12-19T01:44:37.256Z"
     },
     {
       "kind": "macmini",
@@ -557,13 +589,25 @@
         332.6700134277344,
         327.67999267578125,
         326.57000732421875,
-        328.7300109863281,
-        337.760009765625
+        328.7300109863281
       ],
       "asOf": "2026-12-18T21:00:00.000Z"
+    },
+    {
+      "kind": "macmini",
+      "title": "Refurbished Mac mini inventory",
+      "price": null,
+      "currency": "USD",
+      "inStock": false,
+      "vendor": "Apple",
+      "source": "apple:refurb",
+      "url": "https://www.apple.com/shop/refurbished/mac/mac-mini",
+      "note": "Watch the official refurb URL, or fork saadiq/refurb-mini-spy.",
+      "asOf": "2026-09-13T10:55:05.045Z",
+      "extra": {
+        "fromSnapshot": true
+      }
     }
   ],
-  "warnings": [
-    "Apple 翻新页当前没有 Mac mini 在售（缺货时很常见）。"
-  ]
+  "warnings": []
 }
