@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-20T00:10:00.241Z",
+  "asOf": "2026-12-20T05:18:16.735Z",
   "gold": [
     {
       "kind": "gold",
@@ -12,7 +12,6 @@
       "source": "yahoo:GC=F",
       "url": "https://finance.yahoo.com/quote/GC%3DF",
       "spark": [
-        3685.5,
         3515.39990234375,
         3651.39990234375,
         3561.89990234375,
@@ -49,9 +48,8 @@
       "vendor": "gold-api.com",
       "source": "gold-api.com:XAU",
       "url": "https://gold-api.com",
-      "asOf": "2026-12-20T00:09:30Z",
+      "asOf": "2026-12-20T05:18:01Z",
       "spark": [
-        3685.5,
         3515.39990234375,
         3651.39990234375,
         3561.89990234375,
@@ -94,7 +92,6 @@
       "note": "Daily FX table, not tick-level COMEX.",
       "asOf": "2026-12-19T00:00:00.000Z",
       "spark": [
-        3685.5,
         3515.39990234375,
         3651.39990234375,
         3561.89990234375,
@@ -120,15 +117,14 @@
     {
       "kind": "gold",
       "title": "PAXG (tokenized gold)",
-      "price": 3633.73,
+      "price": 3628.67,
       "currency": "USD",
       "unit": "oz",
-      "changePct": 0.08082244995858526,
+      "changePct": -0.15136818550203554,
       "vendor": "CoinGecko",
       "source": "coingecko:pax-gold",
       "url": "https://www.coingecko.com/en/coins/pax-gold",
       "spark": [
-        3594.9916830597795,
         3532.8069656840607,
         3549.3093783253166,
         3573.211999035281,
@@ -158,13 +154,14 @@
         3642.8251384185724,
         3669.870840820043,
         3631.2849582840818,
-        3633.715522231804
+        3633.8175093548834,
+        3628.5313414129578
       ],
       "note": "On-chain gold proxy, not COMEX.",
-      "asOf": "2026-12-20T00:09:54.467Z",
+      "asOf": "2026-12-20T05:18:13.880Z",
       "extra": {
         "usdCny": 6.70570487,
-        "cnyPerGramApprox": 783.41
+        "cnyPerGramApprox": 782.32
       }
     }
   ],
@@ -351,7 +348,7 @@
         "vram": 32,
         "watchModel": "RTX5090"
       },
-      "asOf": "2026-12-20T00:09:54.740Z"
+      "asOf": "2026-12-20T05:18:14.259Z"
     },
     {
       "kind": "gpu",
@@ -367,7 +364,7 @@
         "vram": 16,
         "watchModel": "RTX5080"
       },
-      "asOf": "2026-12-20T00:09:54.741Z"
+      "asOf": "2026-12-20T05:18:14.259Z"
     },
     {
       "kind": "gpu",
@@ -383,12 +380,12 @@
         "vram": 24,
         "watchModel": "RTX4090"
       },
-      "asOf": "2026-12-20T00:09:54.741Z"
+      "asOf": "2026-12-20T05:18:14.259Z"
     },
     {
       "kind": "gpu",
-      "title": "H100 SXM cloud rental · RunPod",
-      "price": 2.69,
+      "title": "H100 NVL cloud rental · RunPod",
+      "price": 2.59,
       "currency": "USD",
       "unit": "GPU-hour",
       "inStock": true,
@@ -396,10 +393,10 @@
       "source": "runpod:graphql",
       "url": "https://www.runpod.io/gpu-instance/pricing",
       "extra": {
-        "vram": 80,
+        "vram": 94,
         "watchModel": "H100"
       },
-      "asOf": "2026-12-20T00:09:54.741Z"
+      "asOf": "2026-12-20T05:18:14.259Z"
     },
     {
       "kind": "gpu",
@@ -415,7 +412,7 @@
         "vram": 180,
         "watchModel": "B200"
       },
-      "asOf": "2026-12-20T00:09:54.741Z"
+      "asOf": "2026-12-20T05:18:14.259Z"
     },
     {
       "kind": "gpu",
@@ -431,7 +428,7 @@
         "vram": 80,
         "watchModel": "A100"
       },
-      "asOf": "2026-12-20T00:09:54.741Z"
+      "asOf": "2026-12-20T05:18:14.259Z"
     },
     {
       "kind": "gpu",
@@ -447,7 +444,7 @@
         "vram": 48,
         "watchModel": "RTX6000"
       },
-      "asOf": "2026-12-20T00:09:54.741Z"
+      "asOf": "2026-12-20T05:18:14.259Z"
     },
     {
       "kind": "gpu",
@@ -497,7 +494,7 @@
       "source": "apple:refurb",
       "url": "https://www.apple.com/shop/refurbished/mac/mac-mini",
       "note": "Watch the official refurb URL, or fork saadiq/refurb-mini-spy.",
-      "asOf": "2026-12-20T00:09:54.916Z"
+      "asOf": "2026-12-20T05:18:14.656Z"
     },
     {
       "kind": "macmini",
@@ -509,7 +506,7 @@
       "source": "static:msrp",
       "url": "https://www.apple.com/shop/buy-mac/mac-mini",
       "note": "US list as of Apple's 2024 M4 refresh; confirm on buy page.",
-      "asOf": "2026-12-20T00:09:54.916Z"
+      "asOf": "2026-12-20T05:18:14.656Z"
     },
     {
       "kind": "macmini",
@@ -521,7 +518,7 @@
       "source": "static:msrp",
       "url": "https://www.apple.com/shop/buy-mac/mac-mini",
       "note": "Typical US starting config; confirm on buy page.",
-      "asOf": "2026-12-20T00:09:54.916Z"
+      "asOf": "2026-12-20T05:18:14.656Z"
     },
     {
       "kind": "macmini",
