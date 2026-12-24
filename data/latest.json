@@ -1,13 +1,13 @@
 {
-  "asOf": "2026-12-23T21:38:49.193Z",
+  "asOf": "2026-12-24T01:59:09.829Z",
   "gold": [
     {
       "kind": "gold",
       "title": "COMEX Gold futures",
-      "price": 3639.7,
+      "price": 3637.7,
       "currency": "USD",
       "unit": "oz",
-      "changePct": 0.898,
+      "changePct": 0.528,
       "vendor": "Yahoo Finance",
       "source": "yahoo:GC=F",
       "url": "https://finance.yahoo.com/quote/GC%3DF",
@@ -33,24 +33,25 @@
         3677.89990234375,
         3635.89990234375,
         3607.300048828125,
-        3639.699951171875
+        3618.60009765625,
+        3637.699951171875
       ],
-      "asOf": "2026-12-23T21:28:31.000Z",
+      "asOf": "2026-12-24T01:49:02.000Z",
       "extra": {
         "usdCny": 6.70727982,
-        "cnyPerGramApprox": 784.88
+        "cnyPerGramApprox": 784.45
       }
     },
     {
       "kind": "gold",
       "title": "Gold spot XAU/USD",
-      "price": 3622.659912,
+      "price": 3622.75,
       "currency": "USD",
       "unit": "oz",
       "vendor": "gold-api.com",
       "source": "gold-api.com:XAU",
       "url": "https://gold-api.com",
-      "asOf": "2026-12-23T21:38:39Z",
+      "asOf": "2026-12-24T01:58:39Z",
       "spark": [
         3651.39990234375,
         3561.89990234375,
@@ -73,11 +74,12 @@
         3677.89990234375,
         3635.89990234375,
         3607.300048828125,
-        3639.699951171875
+        3618.60009765625,
+        3637.699951171875
       ],
       "extra": {
         "usdCny": 6.70727982,
-        "cnyPerGramApprox": 781.21
+        "cnyPerGramApprox": 781.22
       }
     },
     {
@@ -117,21 +119,21 @@
         3677.89990234375,
         3635.89990234375,
         3607.300048828125,
-        3639.699951171875
+        3618.60009765625,
+        3637.699951171875
       ]
     },
     {
       "kind": "gold",
       "title": "PAXG (tokenized gold)",
-      "price": 3598.1,
+      "price": 3598.34,
       "currency": "USD",
       "unit": "oz",
-      "changePct": 0.5335295714442508,
+      "changePct": 0.4914822965082756,
       "vendor": "CoinGecko",
       "source": "coingecko:pax-gold",
       "url": "https://www.coingecko.com/en/coins/pax-gold",
       "spark": [
-        3621.1283229470196,
         3543.4608521605865,
         3571.622389543104,
         3558.05091370749,
@@ -161,13 +163,14 @@
         3649.8121639698006,
         3603.6101389816913,
         3588.1732965862725,
-        3598.378922212507
+        3594.104795712967,
+        3598.097024284068
       ],
       "note": "On-chain gold proxy, not COMEX.",
-      "asOf": "2026-12-23T21:38:46.507Z",
+      "asOf": "2026-12-24T01:59:07.509Z",
       "extra": {
         "usdCny": 6.70727982,
-        "cnyPerGramApprox": 775.91
+        "cnyPerGramApprox": 775.96
       }
     }
   ],
@@ -342,6 +345,22 @@
     },
     {
       "kind": "gpu",
+      "title": "RTX 5090 cloud rental · RunPod",
+      "price": 0.69,
+      "currency": "USD",
+      "unit": "GPU-hour",
+      "inStock": true,
+      "vendor": "RunPod",
+      "source": "runpod:graphql",
+      "url": "https://www.runpod.io/gpu-instance/pricing",
+      "extra": {
+        "vram": 32,
+        "watchModel": "RTX5090"
+      },
+      "asOf": "2026-12-24T01:59:07.765Z"
+    },
+    {
+      "kind": "gpu",
       "title": "RTX 4090 cloud rental · RunPod",
       "price": 0.34,
       "currency": "USD",
@@ -354,12 +373,12 @@
         "vram": 24,
         "watchModel": "RTX4090"
       },
-      "asOf": "2026-12-23T21:38:46.916Z"
+      "asOf": "2026-12-24T01:59:07.765Z"
     },
     {
       "kind": "gpu",
-      "title": "H100 SXM cloud rental · RunPod",
-      "price": 2.69,
+      "title": "H100 PCIe cloud rental · RunPod",
+      "price": 1.99,
       "currency": "USD",
       "unit": "GPU-hour",
       "inStock": true,
@@ -370,7 +389,7 @@
         "vram": 80,
         "watchModel": "H100"
       },
-      "asOf": "2026-12-23T21:38:46.916Z"
+      "asOf": "2026-12-24T01:59:07.765Z"
     },
     {
       "kind": "gpu",
@@ -386,12 +405,12 @@
         "vram": 180,
         "watchModel": "B200"
       },
-      "asOf": "2026-12-23T21:38:46.916Z"
+      "asOf": "2026-12-24T01:59:07.765Z"
     },
     {
       "kind": "gpu",
-      "title": "A100 SXM cloud rental · RunPod",
-      "price": 1.39,
+      "title": "A100 PCIe cloud rental · RunPod",
+      "price": 1.19,
       "currency": "USD",
       "unit": "GPU-hour",
       "inStock": true,
@@ -402,7 +421,23 @@
         "vram": 80,
         "watchModel": "A100"
       },
-      "asOf": "2026-12-23T21:38:46.916Z"
+      "asOf": "2026-12-24T01:59:07.765Z"
+    },
+    {
+      "kind": "gpu",
+      "title": "RTX 6000 Ada cloud rental · RunPod",
+      "price": 0.74,
+      "currency": "USD",
+      "unit": "GPU-hour",
+      "inStock": true,
+      "vendor": "RunPod",
+      "source": "runpod:graphql",
+      "url": "https://www.runpod.io/gpu-instance/pricing",
+      "extra": {
+        "vram": 48,
+        "watchModel": "RTX6000"
+      },
+      "asOf": "2026-12-24T01:59:07.765Z"
     },
     {
       "kind": "gpu",
@@ -435,26 +470,9 @@
         137.77000427246094,
         141.22000122070312,
         141.44000244140625,
-        140.80999755859375
+        134.92999267578125
       ],
       "asOf": "2026-12-23T21:00:00.000Z"
-    },
-    {
-      "kind": "gpu",
-      "title": "RTX 5090 cloud rental · RunPod",
-      "price": 0.69,
-      "currency": "USD",
-      "unit": "GPU-hour",
-      "inStock": true,
-      "vendor": "RunPod",
-      "source": "runpod:graphql",
-      "url": "https://www.runpod.io/gpu-instance/pricing",
-      "extra": {
-        "vram": 32,
-        "watchModel": "RTX5090",
-        "fromSnapshot": true
-      },
-      "asOf": "2026-09-13T10:55:05.227Z"
     },
     {
       "kind": "gpu",
@@ -469,23 +487,6 @@
       "extra": {
         "vram": 16,
         "watchModel": "RTX5080",
-        "fromSnapshot": true
-      },
-      "asOf": "2026-09-13T10:55:05.227Z"
-    },
-    {
-      "kind": "gpu",
-      "title": "RTX 6000 Ada cloud rental · RunPod",
-      "price": 0.74,
-      "currency": "USD",
-      "unit": "GPU-hour",
-      "inStock": true,
-      "vendor": "RunPod",
-      "source": "runpod:graphql",
-      "url": "https://www.runpod.io/gpu-instance/pricing",
-      "extra": {
-        "vram": 48,
-        "watchModel": "RTX6000",
         "fromSnapshot": true
       },
       "asOf": "2026-09-13T10:55:05.227Z"
@@ -505,7 +506,7 @@
       "extra": {
         "sku": "G1KZ9LL/A"
       },
-      "asOf": "2026-12-23T21:38:46.677Z"
+      "asOf": "2026-12-24T01:59:07.413Z"
     },
     {
       "kind": "macmini",
@@ -517,7 +518,7 @@
       "source": "static:msrp",
       "url": "https://www.apple.com/shop/buy-mac/mac-mini",
       "note": "US list as of Apple's 2024 M4 refresh; confirm on buy page.",
-      "asOf": "2026-12-23T21:38:46.677Z"
+      "asOf": "2026-12-24T01:59:07.445Z"
     },
     {
       "kind": "macmini",
@@ -529,7 +530,7 @@
       "source": "static:msrp",
       "url": "https://www.apple.com/shop/buy-mac/mac-mini",
       "note": "Typical US starting config; confirm on buy page.",
-      "asOf": "2026-12-23T21:38:46.677Z"
+      "asOf": "2026-12-24T01:59:07.445Z"
     },
     {
       "kind": "macmini",
@@ -562,7 +563,7 @@
         328.7300109863281,
         337.760009765625,
         342.010009765625,
-        342.42999267578125
+        341.5400085449219
       ],
       "asOf": "2026-12-23T21:00:01.000Z"
     },
