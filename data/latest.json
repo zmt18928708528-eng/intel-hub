@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-27T09:30:49.936Z",
+  "asOf": "2026-12-27T16:40:55.633Z",
   "gold": [
     {
       "kind": "gold",
@@ -42,13 +42,13 @@
     {
       "kind": "gold",
       "title": "Gold spot XAU/USD",
-      "price": 3636.98999,
+      "price": 3638.100098,
       "currency": "USD",
       "unit": "oz",
       "vendor": "gold-api.com",
       "source": "gold-api.com:XAU",
       "url": "https://gold-api.com",
-      "asOf": "2026-12-27T09:30:45Z",
+      "asOf": "2026-12-27T16:40:46Z",
       "spark": [
         3639.60009765625,
         3665.800048828125,
@@ -73,7 +73,7 @@
       ],
       "extra": {
         "usdCny": 6.68242188,
-        "cnyPerGramApprox": 781.39
+        "cnyPerGramApprox": 781.63
       }
     },
     {
@@ -117,10 +117,10 @@
     {
       "kind": "gold",
       "title": "PAXG (tokenized gold)",
-      "price": 3614.35,
+      "price": 3616.65,
       "currency": "USD",
       "unit": "oz",
-      "changePct": 0.06955226104925014,
+      "changePct": 0.09024755784226622,
       "vendor": "CoinGecko",
       "source": "coingecko:pax-gold",
       "url": "https://www.coingecko.com/en/coins/pax-gold",
@@ -155,21 +155,21 @@
         3611.44763980967,
         3612.3607169490456,
         3613.921390049657,
-        3614.127716991407
+        3616.7672988354534
       ],
       "note": "On-chain gold proxy, not COMEX.",
-      "asOf": "2026-12-27T09:30:47.701Z",
+      "asOf": "2026-12-27T16:40:49.879Z",
       "extra": {
         "usdCny": 6.68242188,
-        "cnyPerGramApprox": 776.52
+        "cnyPerGramApprox": 777.02
       }
     }
   ],
   "gpu": [
     {
       "kind": "gpu",
-      "title": "RTX5090D cloud rental · Vast.ai",
-      "price": 0.3333,
+      "title": "RTX 5090 cloud rental · Vast.ai",
+      "price": 0.3067,
       "currency": "USD",
       "unit": "GPU-hour",
       "inStock": true,
@@ -177,19 +177,19 @@
       "source": "gputracker.dev",
       "url": "https://vast.ai/",
       "extra": {
-        "region": "China",
+        "region": "US-West",
         "vram": 32,
         "gpuCount": 1,
         "availability": "High",
         "watchModel": "RTX5090",
         "stale": false
       },
-      "asOf": "2026-12-27T09:20:31.746215+00:00"
+      "asOf": "2026-12-27T12:13:01.533234+00:00"
     },
     {
       "kind": "gpu",
       "title": "RTX 5080 cloud rental · Vast.ai",
-      "price": 0.16,
+      "price": 0.32,
       "currency": "USD",
       "unit": "GPU-hour",
       "inStock": true,
@@ -199,12 +199,12 @@
       "extra": {
         "region": "us-massachusetts",
         "vram": 16,
-        "gpuCount": 1,
+        "gpuCount": 2,
         "availability": "High",
         "watchModel": "RTX5080",
         "stale": false
       },
-      "asOf": "2026-12-27T09:20:31.746215+00:00"
+      "asOf": "2026-12-27T12:13:01.533234+00:00"
     },
     {
       "kind": "gpu",
@@ -217,14 +217,14 @@
       "source": "gputracker.dev",
       "url": "https://vast.ai/",
       "extra": {
-        "region": "Asia-Pacific",
+        "region": "us-newyork",
         "vram": 12,
         "gpuCount": 1,
         "availability": "High",
         "watchModel": "RTX5070",
         "stale": false
       },
-      "asOf": "2026-12-27T09:20:31.746215+00:00"
+      "asOf": "2026-12-27T12:13:01.533234+00:00"
     },
     {
       "kind": "gpu",
@@ -237,19 +237,19 @@
       "source": "gputracker.dev",
       "url": "https://vast.ai/",
       "extra": {
-        "region": "China",
+        "region": "US-West",
         "vram": 24,
         "gpuCount": 1,
         "availability": "High",
         "watchModel": "RTX4090",
         "stale": false
       },
-      "asOf": "2026-12-27T09:20:31.746215+00:00"
+      "asOf": "2026-12-27T12:13:01.533234+00:00"
     },
     {
       "kind": "gpu",
       "title": "H100 cloud rental · Nebius",
-      "price": 1,
+      "price": 1.01,
       "currency": "USD",
       "unit": "GPU-hour",
       "inStock": true,
@@ -264,7 +264,7 @@
         "watchModel": "H100",
         "stale": false
       },
-      "asOf": "2026-12-27T09:20:31.746215+00:00"
+      "asOf": "2026-12-27T12:13:01.533234+00:00"
     },
     {
       "kind": "gpu",
@@ -284,7 +284,7 @@
         "watchModel": "B200",
         "stale": false
       },
-      "asOf": "2026-12-27T09:20:31.746215+00:00"
+      "asOf": "2026-12-27T12:13:01.533234+00:00"
     },
     {
       "kind": "gpu",
@@ -297,19 +297,19 @@
       "source": "gputracker.dev",
       "url": "https://vast.ai/",
       "extra": {
-        "region": "us-florida",
-        "vram": 40,
+        "region": "EU-West",
+        "vram": 80,
         "gpuCount": 1,
         "availability": "High",
         "watchModel": "A100",
         "stale": false
       },
-      "asOf": "2026-12-27T09:20:31.746215+00:00"
+      "asOf": "2026-12-27T12:13:01.533234+00:00"
     },
     {
       "kind": "gpu",
       "title": "RTX6000D cloud rental · Vast.ai",
-      "price": 0.3333,
+      "price": 0.5333,
       "currency": "USD",
       "unit": "GPU-hour",
       "inStock": true,
@@ -324,12 +324,12 @@
         "watchModel": "RTX6000",
         "stale": false
       },
-      "asOf": "2026-12-27T09:20:31.746215+00:00"
+      "asOf": "2026-12-27T12:13:01.533234+00:00"
     },
     {
       "kind": "gpu",
-      "title": "RTX 5090 cloud rental · RunPod",
-      "price": 0.69,
+      "title": "RTX 5080 cloud rental · RunPod",
+      "price": 0.39,
       "currency": "USD",
       "unit": "GPU-hour",
       "inStock": true,
@@ -337,10 +337,10 @@
       "source": "runpod:graphql",
       "url": "https://www.runpod.io/gpu-instance/pricing",
       "extra": {
-        "vram": 32,
-        "watchModel": "RTX5090"
+        "vram": 16,
+        "watchModel": "RTX5080"
       },
-      "asOf": "2026-12-27T09:30:48.069Z"
+      "asOf": "2026-12-27T16:40:50.075Z"
     },
     {
       "kind": "gpu",
@@ -356,7 +356,7 @@
         "vram": 24,
         "watchModel": "RTX4090"
       },
-      "asOf": "2026-12-27T09:30:48.069Z"
+      "asOf": "2026-12-27T16:40:50.075Z"
     },
     {
       "kind": "gpu",
@@ -372,7 +372,7 @@
         "vram": 80,
         "watchModel": "H100"
       },
-      "asOf": "2026-12-27T09:30:48.069Z"
+      "asOf": "2026-12-27T16:40:50.075Z"
     },
     {
       "kind": "gpu",
@@ -388,12 +388,12 @@
         "vram": 180,
         "watchModel": "B200"
       },
-      "asOf": "2026-12-27T09:30:48.069Z"
+      "asOf": "2026-12-27T16:40:50.075Z"
     },
     {
       "kind": "gpu",
-      "title": "A100 SXM 40GB cloud rental · RunPod",
-      "price": 1,
+      "title": "A100 PCIe cloud rental · RunPod",
+      "price": 1.19,
       "currency": "USD",
       "unit": "GPU-hour",
       "inStock": true,
@@ -401,10 +401,10 @@
       "source": "runpod:graphql",
       "url": "https://www.runpod.io/gpu-instance/pricing",
       "extra": {
-        "vram": 40,
+        "vram": 80,
         "watchModel": "A100"
       },
-      "asOf": "2026-12-27T09:30:48.069Z"
+      "asOf": "2026-12-27T16:40:50.075Z"
     },
     {
       "kind": "gpu",
@@ -444,8 +444,8 @@
     },
     {
       "kind": "gpu",
-      "title": "RTX 5080 cloud rental · RunPod",
-      "price": 0.39,
+      "title": "RTX 5090 cloud rental · RunPod",
+      "price": 0.69,
       "currency": "USD",
       "unit": "GPU-hour",
       "inStock": true,
@@ -453,8 +453,8 @@
       "source": "runpod:graphql",
       "url": "https://www.runpod.io/gpu-instance/pricing",
       "extra": {
-        "vram": 16,
-        "watchModel": "RTX5080",
+        "vram": 32,
+        "watchModel": "RTX5090",
         "fromSnapshot": true
       },
       "asOf": "2026-09-13T10:55:05.227Z"
@@ -491,7 +491,7 @@
       "extra": {
         "sku": "G1KZ9LL/A"
       },
-      "asOf": "2026-12-27T09:30:47.981Z"
+      "asOf": "2026-12-27T16:40:49.941Z"
     },
     {
       "kind": "macmini",
@@ -503,7 +503,7 @@
       "source": "static:msrp",
       "url": "https://www.apple.com/shop/buy-mac/mac-mini",
       "note": "US list as of Apple's 2024 M4 refresh; confirm on buy page.",
-      "asOf": "2026-12-27T09:30:47.981Z"
+      "asOf": "2026-12-27T16:40:49.941Z"
     },
     {
       "kind": "macmini",
@@ -515,7 +515,7 @@
       "source": "static:msrp",
       "url": "https://www.apple.com/shop/buy-mac/mac-mini",
       "note": "Typical US starting config; confirm on buy page.",
-      "asOf": "2026-12-27T09:30:47.981Z"
+      "asOf": "2026-12-27T16:40:49.941Z"
     },
     {
       "kind": "macmini",
