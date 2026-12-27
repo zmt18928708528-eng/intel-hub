@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-26T23:07:50.409Z",
+  "asOf": "2026-12-27T02:40:16.705Z",
   "gold": [
     {
       "kind": "gold",
@@ -49,7 +49,7 @@
       "vendor": "gold-api.com",
       "source": "gold-api.com:XAU",
       "url": "https://gold-api.com",
-      "asOf": "2026-12-26T23:07:44Z",
+      "asOf": "2026-12-27T02:39:45Z",
       "spark": [
         3535.800048828125,
         3639.60009765625,
@@ -120,15 +120,14 @@
     {
       "kind": "gold",
       "title": "PAXG (tokenized gold)",
-      "price": 3614.01,
+      "price": 3612.26,
       "currency": "USD",
       "unit": "oz",
-      "changePct": 0.026416389986970996,
+      "changePct": -0.0024554968221782297,
       "vendor": "CoinGecko",
       "source": "coingecko:pax-gold",
       "url": "https://www.coingecko.com/en/coins/pax-gold",
       "spark": [
-        3558.05091370749,
         3651.217942309441,
         3649.620892923939,
         3683.249178405557,
@@ -158,21 +157,22 @@
         3594.104795712967,
         3611.44763980967,
         3612.3607169490456,
-        3614.136940530201
+        3613.921390049657,
+        3612.173291103334
       ],
       "note": "On-chain gold proxy, not COMEX.",
-      "asOf": "2026-12-26T23:07:47.645Z",
+      "asOf": "2026-12-27T02:40:14.215Z",
       "extra": {
         "usdCny": 6.70595288,
-        "cnyPerGramApprox": 779.19
+        "cnyPerGramApprox": 778.81
       }
     }
   ],
   "gpu": [
     {
       "kind": "gpu",
-      "title": "RTX5090 cloud rental · Vast.ai",
-      "price": 0.094,
+      "title": "RTX 5090 cloud rental · Vast.ai",
+      "price": 0.201,
       "currency": "USD",
       "unit": "GPU-hour",
       "inStock": true,
@@ -180,20 +180,19 @@
       "source": "gputracker.dev",
       "url": "https://vast.ai/",
       "extra": {
-        "region": "US-East",
+        "region": "vn-vietnam",
         "vram": 32,
         "gpuCount": 1,
         "availability": "High",
         "watchModel": "RTX5090",
-        "stale": true
+        "stale": false
       },
-      "note": "gputracker 快照较旧，云租价请对照 RunPod。",
-      "asOf": "2026-04-19T12:31:57.821334+00:00"
+      "asOf": "2026-12-26T21:08:02.801779+00:00"
     },
     {
       "kind": "gpu",
-      "title": "RTX5080 cloud rental · Vast.ai",
-      "price": 0.1067,
+      "title": "RTX 5080 cloud rental · Vast.ai",
+      "price": 0.32,
       "currency": "USD",
       "unit": "GPU-hour",
       "inStock": true,
@@ -201,20 +200,19 @@
       "source": "gputracker.dev",
       "url": "https://vast.ai/",
       "extra": {
-        "region": "sk-slovakia",
+        "region": "us-massachusetts",
         "vram": 16,
-        "gpuCount": 1,
+        "gpuCount": 2,
         "availability": "High",
         "watchModel": "RTX5080",
-        "stale": true
+        "stale": false
       },
-      "note": "gputracker 快照较旧，云租价请对照 RunPod。",
-      "asOf": "2026-04-19T12:31:57.821334+00:00"
+      "asOf": "2026-12-26T21:08:02.801779+00:00"
     },
     {
       "kind": "gpu",
-      "title": "RTX5070 cloud rental · Vast.ai",
-      "price": 0.0067,
+      "title": "RTX 5070 cloud rental · Vast.ai",
+      "price": 0.12,
       "currency": "USD",
       "unit": "GPU-hour",
       "inStock": true,
@@ -222,20 +220,19 @@
       "source": "gputracker.dev",
       "url": "https://vast.ai/",
       "extra": {
-        "region": "US-West",
+        "region": "us-connecticut",
         "vram": 12,
         "gpuCount": 1,
         "availability": "High",
         "watchModel": "RTX5070",
-        "stale": true
+        "stale": false
       },
-      "note": "gputracker 快照较旧，云租价请对照 RunPod。",
-      "asOf": "2026-04-19T12:31:57.821334+00:00"
+      "asOf": "2026-12-26T21:08:02.801779+00:00"
     },
     {
       "kind": "gpu",
-      "title": "RTX4090 cloud rental · Vast.ai",
-      "price": 0.1307,
+      "title": "RTX 4090 cloud rental · Vast.ai",
+      "price": 0.2667,
       "currency": "USD",
       "unit": "GPU-hour",
       "inStock": true,
@@ -243,41 +240,39 @@
       "source": "gputracker.dev",
       "url": "https://vast.ai/",
       "extra": {
-        "region": "",
+        "region": "China",
         "vram": 24,
         "gpuCount": 1,
         "availability": "High",
         "watchModel": "RTX4090",
-        "stale": true
+        "stale": false
       },
-      "note": "gputracker 快照较旧，云租价请对照 RunPod。",
-      "asOf": "2026-04-19T12:31:57.821334+00:00"
+      "asOf": "2026-12-26T21:08:02.801779+00:00"
     },
     {
       "kind": "gpu",
-      "title": "H100 cloud rental · Verda",
-      "price": 0.8015,
+      "title": "H100 cloud rental · Nebius",
+      "price": 0.82,
       "currency": "USD",
       "unit": "GPU-hour",
       "inStock": true,
-      "vendor": "Verda",
+      "vendor": "Nebius",
       "source": "gputracker.dev",
-      "url": "https://verda.ai/",
+      "url": "https://nebius.ai/",
       "extra": {
-        "region": "EU-Central",
+        "region": "eu-north1",
         "vram": 80,
         "gpuCount": 1,
         "availability": "High",
         "watchModel": "H100",
-        "stale": true
+        "stale": false
       },
-      "note": "gputracker 快照较旧，云租价请对照 RunPod。",
-      "asOf": "2026-04-19T12:31:57.821334+00:00"
+      "asOf": "2026-12-26T21:08:02.801779+00:00"
     },
     {
       "kind": "gpu",
       "title": "B200 cloud rental · Verda",
-      "price": 1.712,
+      "price": 3.762,
       "currency": "USD",
       "unit": "GPU-hour",
       "inStock": true,
@@ -290,15 +285,34 @@
         "gpuCount": 1,
         "availability": "High",
         "watchModel": "B200",
-        "stale": true
+        "stale": false
       },
-      "note": "gputracker 快照较旧，云租价请对照 RunPod。",
-      "asOf": "2026-04-19T12:31:57.821334+00:00"
+      "asOf": "2026-12-26T21:08:02.801779+00:00"
     },
     {
       "kind": "gpu",
       "title": "A100 cloud rental · Vast.ai",
-      "price": 0.08,
+      "price": 0.2,
+      "currency": "USD",
+      "unit": "GPU-hour",
+      "inStock": true,
+      "vendor": "Vast.ai",
+      "source": "gputracker.dev",
+      "url": "https://vast.ai/",
+      "extra": {
+        "region": "us-florida",
+        "vram": 40,
+        "gpuCount": 1,
+        "availability": "High",
+        "watchModel": "A100",
+        "stale": false
+      },
+      "asOf": "2026-12-26T21:08:02.801779+00:00"
+    },
+    {
+      "kind": "gpu",
+      "title": "RTX6000D cloud rental · Vast.ai",
+      "price": 0.3333,
       "currency": "USD",
       "unit": "GPU-hour",
       "inStock": true,
@@ -307,35 +321,13 @@
       "url": "https://vast.ai/",
       "extra": {
         "region": "EU-Central",
-        "vram": 40,
-        "gpuCount": 1,
-        "availability": "High",
-        "watchModel": "A100",
-        "stale": true
-      },
-      "note": "gputracker 快照较旧，云租价请对照 RunPod。",
-      "asOf": "2026-04-19T12:31:57.821334+00:00"
-    },
-    {
-      "kind": "gpu",
-      "title": "RTX6000Ada cloud rental · Verda",
-      "price": 0.2892,
-      "currency": "USD",
-      "unit": "GPU-hour",
-      "inStock": true,
-      "vendor": "Verda",
-      "source": "gputracker.dev",
-      "url": "https://verda.ai/",
-      "extra": {
-        "region": "EU-Central",
-        "vram": 48,
+        "vram": 84,
         "gpuCount": 1,
         "availability": "High",
         "watchModel": "RTX6000",
-        "stale": true
+        "stale": false
       },
-      "note": "gputracker 快照较旧，云租价请对照 RunPod。",
-      "asOf": "2026-04-19T12:31:57.821334+00:00"
+      "asOf": "2026-12-26T21:08:02.801779+00:00"
     },
     {
       "kind": "gpu",
@@ -351,7 +343,7 @@
         "vram": 32,
         "watchModel": "RTX5090"
       },
-      "asOf": "2026-12-26T23:07:47.902Z"
+      "asOf": "2026-12-27T02:40:14.503Z"
     },
     {
       "kind": "gpu",
@@ -367,7 +359,7 @@
         "vram": 16,
         "watchModel": "RTX5080"
       },
-      "asOf": "2026-12-26T23:07:47.902Z"
+      "asOf": "2026-12-27T02:40:14.503Z"
     },
     {
       "kind": "gpu",
@@ -383,7 +375,7 @@
         "vram": 24,
         "watchModel": "RTX4090"
       },
-      "asOf": "2026-12-26T23:07:47.902Z"
+      "asOf": "2026-12-27T02:40:14.503Z"
     },
     {
       "kind": "gpu",
@@ -399,7 +391,7 @@
         "vram": 94,
         "watchModel": "H100"
       },
-      "asOf": "2026-12-26T23:07:47.903Z"
+      "asOf": "2026-12-27T02:40:14.503Z"
     },
     {
       "kind": "gpu",
@@ -415,7 +407,7 @@
         "vram": 180,
         "watchModel": "B200"
       },
-      "asOf": "2026-12-26T23:07:47.903Z"
+      "asOf": "2026-12-27T02:40:14.503Z"
     },
     {
       "kind": "gpu",
@@ -431,7 +423,7 @@
         "vram": 40,
         "watchModel": "A100"
       },
-      "asOf": "2026-12-26T23:07:47.903Z"
+      "asOf": "2026-12-27T02:40:14.503Z"
     },
     {
       "kind": "gpu",
@@ -447,7 +439,7 @@
         "vram": 48,
         "watchModel": "RTX6000"
       },
-      "asOf": "2026-12-26T23:07:47.903Z"
+      "asOf": "2026-12-27T02:40:14.503Z"
     },
     {
       "kind": "gpu",
@@ -500,7 +492,7 @@
       "extra": {
         "sku": "G1KZ9LL/A"
       },
-      "asOf": "2026-12-26T23:07:47.672Z"
+      "asOf": "2026-12-27T02:40:14.630Z"
     },
     {
       "kind": "macmini",
@@ -512,7 +504,7 @@
       "source": "static:msrp",
       "url": "https://www.apple.com/shop/buy-mac/mac-mini",
       "note": "US list as of Apple's 2024 M4 refresh; confirm on buy page.",
-      "asOf": "2026-12-26T23:07:47.672Z"
+      "asOf": "2026-12-27T02:40:14.630Z"
     },
     {
       "kind": "macmini",
@@ -524,7 +516,7 @@
       "source": "static:msrp",
       "url": "https://www.apple.com/shop/buy-mac/mac-mini",
       "note": "Typical US starting config; confirm on buy page.",
-      "asOf": "2026-12-26T23:07:47.672Z"
+      "asOf": "2026-12-27T02:40:14.630Z"
     },
     {
       "kind": "macmini",
